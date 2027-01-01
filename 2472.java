@@ -18,7 +18,7 @@ class Solution {
                             count++;
                             lastEnd = right + 1;
                         }
-                        // Stop expanding once we find the shortest valid palindrome for this 
+                        // Stop expanding once we find the shortest valid palindrome for this center
                         break;
                     }
                     left--;
